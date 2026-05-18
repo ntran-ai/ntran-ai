@@ -17,9 +17,8 @@ Outside of development, I’m interested in finance, investing, business operati
 - Learning modern full-stack development
 
 ## Reach Me
-- GitHub: [yourusername]
-- LinkedIn: [yourlinkedin]
-- Email: [youremail]
+- GitHub: ntran-ai
+- LinkedIn: https://www.linkedin.com/in/nathan-tran-760641319/
 
 <!--
 **ntran-ai/ntran-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
